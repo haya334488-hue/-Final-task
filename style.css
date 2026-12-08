@@ -1,0 +1,31 @@
+body{
+  background-color: #f0f8ff;
+  font-family: "Cairo", Tahoma, sans-serif;
+  text-aLign:center;
+}
+  h1{
+    coLor:#0066cc;
+    font-size:36px;
+  }
+    p{
+      coLor:#333;
+      font-size:20px;
+      Line-height:1.5;
+     width :60%;
+      padding:15px;
+      margin: 20px auto;
+    }
+      
+    
+     
+     
+     
+     
+button{
+    background-coLor   :#2563eb;
+       coLor:#ffffff;
+       border:none;
+      border-radius :8px;
+       padding:10px 20px;
+       font-family:16px;
+     }
